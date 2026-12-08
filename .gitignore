@@ -1,0 +1,42 @@
+# 1. Dependencies (Huge folders that can be reinstalled)
+node_modules/
+vendor/
+.venv/
+venv/
+__pycache__/
+
+# 2. Secrets & Local Environment Variables (Never push API keys)
+.env
+.env.*
+!.env.example
+*.pem
+
+# 3. Build Outputs & Caches (Generated automatically)
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+.parcel-cache/
+.vite/
+
+# 4. Logs & Temporary Files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+tmp/
+temp/
+
+# 5. Operating System Clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 6. Code Editor / IDE Settings
+.vscode/
+.idea/
+*.swp
+*.swo
