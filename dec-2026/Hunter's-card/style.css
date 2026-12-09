@@ -1,0 +1,90 @@
+body {
+    background-color: #1B45D7
+}
+
+h1{
+    font-family: 'Press Start 2P', sans-serif;
+  font-weight: 900;
+  text-align: center;
+  color:chartreuse;
+
+}
+.Information {
+
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    flex-direction: row;
+    justify-content: space-around;
+    border: 2px dotted white;
+    
+}
+
+.Profile{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: azure;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 13px;
+
+}
+
+.data{
+    display:flex;
+    flex-wrap: wrap;
+    gap: 16px;
+
+}
+
+.data > div{
+    display: flex;
+    flex : 0 0 calc(50% - 8px);
+    box-sizing: border-box;
+    height: 100px;
+    justify-content: space-around;
+
+}
+
+.data > div button{
+    display: flex;
+    width: 300px;
+    height: 100px;
+    box-sizing: border-box;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+    font-family:'michroma', sans-serif;
+}
+
+#s:hover{
+    background-color:aqua;
+    cursor: pointer;
+}
+
+#p:hover{
+    background-color:red;
+    cursor: pointer;
+}
+
+#l:hover{
+    background-color: chartreuse;
+    cursor: pointer;
+}
+
+#w:hover{
+    background-color:darkmagenta;
+    cursor: pointer;
+}
+
+.pro{
+    color: aqua;
+}
+
+.ab{
+    color: blue;
+    font-size: 25px;
+    font-weight: 1000;
+
+}
