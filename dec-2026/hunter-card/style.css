@@ -48,7 +48,7 @@ h1{
 
 .data > div button{
     display: flex;
-    max-width: 300px;
+    width: 300px;
     height: 100px;
     box-sizing: border-box;
     text-align: center;
